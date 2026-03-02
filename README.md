@@ -1,6 +1,5 @@
 # Demo Go Service - GHAS Testing
 
-**⚠️ WARNING: This repository contains intentionally vulnerable dependencies for security scanning demonstration purposes.**
 
 ## Purpose
 
